@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="LocationHeatMapApp.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:maps="clr-namespace:Microsoft.Maui.Controls.Maps;assembly=Microsoft.Maui.Controls.Maps"
+    Title="MainView">
+
+    <Grid RowDefinitions="60,*,180">
+
+        <Label
+            Grid.Row="0"
+            Text="MainView"
+            BackgroundColor="#512BD4"
+            TextColor="White"
+            FontSize="20"
+            FontAttributes="Bold"
+            HorizontalTextAlignment="Center"
+            VerticalTextAlignment="Center" />
+
+        <maps:Map
+            x:Name="LocationMap"
+            Grid.Row="1"
+            IsShowingUser="True"
+            MapType="Street" />
+
+        <VerticalStackLayout
+            Grid.Row="2"
+            Padding="15"
+            Spacing="10"
+            BackgroundColor="White">
+
+            <Button
+                Text="Save Current Location"
+                BackgroundColor="#512BD4"
+                TextColor="White"
+                Clicked="OnSaveLocationClicked" />
+
+            <Button
+                Text="Add Demo Heat Point"
+                BackgroundColor="Green"
+                TextColor="White"
+                Clicked="OnAddDemoPointClicked" />
+
+            <Button
+                Text="Clear Locations"
+                BackgroundColor="Red"
+                TextColor="White"
+                Clicked="OnClearLocationsClicked" />
+
+            <Label
+                x:Name="CounterLabel"
+                Text="Saved locations: 0"
+                HorizontalTextAlignment="Center"
+                FontAttributes="Bold" />
+
+        </VerticalStackLayout>
+
+    </Grid>
+</ContentPage>

@@ -1,0 +1,12 @@
+C:\LocationHeatMapApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\LocationHeatMapApp.csproj.AssemblyReference.cache
+C:\LocationHeatMapApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauiimage.inputs
+C:\LocationHeatMapApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauifont.inputs
+C:\LocationHeatMapApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauisplash.inputs
+C:\LocationHeatMapApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\mauimanifest.stamp
+C:\LocationHeatMapApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.g.i.cs
+C:\LocationHeatMapApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.g.cs
+C:\LocationHeatMapApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\XamlTypeInfo.g.cs
+C:\LocationHeatMapApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.xaml
+C:\LocationHeatMapApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\Platforms\Windows\App.xbf
+C:\LocationHeatMapApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\XamlSaveStateFile.xml
+C:\LocationHeatMapApp\obj\Debug\net10.0-windows10.0.19041.0\win-x64\LocationHeatMapApp.GeneratedMSBuildEditorConfig.editorconfig
